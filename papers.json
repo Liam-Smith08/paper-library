@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Self-Immunizing Zero-Shot Log Anomaly Detection via Log-Domain Adversarial Reasoning Simulation",
+    "authors": [
+      "Liam Smith",
+      "James Brown"
+    ],
+    "abstract": "We present Self-Immunizing Zero-Shot Log Anomaly Detection via Log-Domain Adversarial Reasoning Simulation, a full-stack approach for zero-shot log anomaly detection that is designed to remain reliable under realistic perturbations rather than only under clean evaluation. The central idea is to separate raw task evidence from certification signals, allowing the model to issue a confident prediction only when the supporting reasoning remains stable across controlled perturbation views. We instantiate this idea with a modular pipeline composed of semantic event parser, causal prompt constructor, adversarial trace simulator, consensus verifier, and we evaluate it on HDFS, BGL, Thunderbird. Across in-domain, shifted, and ablated settings, the proposed system delivers stronger aggregate performance and more stable failure behavior than prior baselines.",
+    "path": "self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation",
+    "dir": "/Users/surevil/Documents/private/Idea2Paper/release/scholar_repos/self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation"
+  },
+  {
+    "title": "Faithful LLM Agent Assistance for Software Maintenance Systems",
+    "authors": [
+      "Liam Smith",
+      "James Brown"
+    ],
+    "abstract": "We study an LLM-agent software maintenance system that assists developers with issue triage, patch generation, validation, and human-in-the-loop repair under privacy and robustness constraints. Existing agent frameworks often generate plausible but incorrect patches due to misalignment between developer intent, ambiguous issue reports, or incomplete repository context. To address this, we introduce FLAASM (Faithful LLM Agent Assistance for Software Maintenance Systems), a trace-guided maintenance assistant that unifies repository retrieval, constrained task planning, sandboxed execution, and feedback calibration into a single collaborative loop. FLAASM explicitly verifies alignment between retrieved evidence, developer instructions, and proposed actions using a step-wise faithfulness detector. We evaluate FLAASM on three benchmarks—AgentBench-Tasks, SWE-Bench-Lite, and RCL-Agent Logs—against strong baselines including Reflexion, TRAIL, and RAFFLES. Our results show consistent improvements in success rate (up to +18.2%), patch acceptance by developers (+22.7%), and robustness under misleading tickets, while maintaining low latency through local indexing and efficient subtask decomposition.",
+    "path": "faithful-llm-agent-assistance-for-software-maintenance-systems",
+    "dir": "/Users/surevil/Documents/private/Idea2Paper/release/scholar_repos/faithful-llm-agent-assistance-for-software-maintenance-systems"
+  }
+]

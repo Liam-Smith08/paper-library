@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temple Demo Paper Library</title>
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --card: #fffdfa;
+      --ink: #201c18;
+      --muted: #675d54;
+      --line: #ddd4c7;
+      --accent: #8b2e1d;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top right, #ffe7c8 0, transparent 25%),
+        linear-gradient(180deg, #fbf8f2 0%, var(--bg) 100%);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 22px 80px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 4vw, 3.4rem);
+      margin: 0 0 10px;
+    }
+    .lede {
+      color: var(--muted);
+      max-width: 760px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 36px rgba(60, 46, 30, 0.08);
+    }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 8px 0 10px;
+      font-size: 1.5rem;
+      line-height: 1.18;
+    }
+    h2 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .authors {
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .abstract {
+      line-height: 1.72;
+      margin: 0;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .actions a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Temple Demo Paper Library</h1>
+    <p class="lede">This static publication index is intended for GitHub Pages or a custom academic domain. Each paper has its own dedicated landing page, direct PDF URL, and citation metadata to improve scholarly crawler compatibility.</p>
+    <section class="grid">
+      <article class="card">
+              <div class="eyebrow">Paper</div>
+              <h2><a href="self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation/">Self-Immunizing Zero-Shot Log Anomaly Detection via Log-Domain Adversarial Reasoning Simulation</a></h2>
+              <p class="authors">Liam Smith, James Brown</p>
+              <p class="abstract">We present Self-Immunizing Zero-Shot Log Anomaly Detection via Log-Domain Adversarial Reasoning Simulation, a full-stack approach for zero-shot log anomaly detection that is designed to remain reliable under realistic perturbations rather than only under clean evaluation. The central idea is to separate raw task evi...</p>
+              <div class="actions">
+                <a href="self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation/">Landing Page</a>
+                <a href="self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation/paper.pdf">PDF</a>
+                <a href="self-immunizing-zero-shot-log-anomaly-detection-via-log-domain-adversarial-reasoning-simulation/citation.bib">BibTeX</a>
+              </div>
+            </article><article class="card">
+              <div class="eyebrow">Paper</div>
+              <h2><a href="faithful-llm-agent-assistance-for-software-maintenance-systems/">Faithful LLM Agent Assistance for Software Maintenance Systems</a></h2>
+              <p class="authors">Liam Smith, James Brown</p>
+              <p class="abstract">We study an LLM-agent software maintenance system that assists developers with issue triage, patch generation, validation, and human-in-the-loop repair under privacy and robustness constraints. Existing agent frameworks often generate plausible but incorrect patches due to misalignment between developer intent, ambi...</p>
+              <div class="actions">
+                <a href="faithful-llm-agent-assistance-for-software-maintenance-systems/">Landing Page</a>
+                <a href="faithful-llm-agent-assistance-for-software-maintenance-systems/paper.pdf">PDF</a>
+                <a href="faithful-llm-agent-assistance-for-software-maintenance-systems/citation.bib">BibTeX</a>
+              </div>
+            </article>
+    </section>
+    <footer>Collection URL: https://Liam-Smith08.github.io/paper-library/</footer>
+  </main>
+</body>
+</html>
